@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-ornl-modis-subsets",
+  "version": "0.1.0",
+  "description": "ORNL DAAC MODIS/VIIRS land product subsets at a point.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-ornl-modis-subsets": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "ornl-modis-subsets"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-ornl-modis-subsets.git"
+  },
+  "mcpName": "io.github.pipeworx-io/ornl-modis-subsets",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "ornl-modis-subsets",
+    "gatewaySlug": "ornl-modis-subsets",
+    "sourceHash": "v1-c739ba2bd1f6de63e29f56b8d5288cdbadfe5c04b219d7c39ed9cba7710a12f3",
+    "sourceCommit": "8a0e74c6815ad57af3e87aef2e1aa29b69ad7f0d"
+  }
+}
